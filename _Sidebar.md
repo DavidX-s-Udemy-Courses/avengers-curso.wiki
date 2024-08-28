@@ -3,4 +3,4 @@
 
 ## Body
 
-## Foother
+## Footer
